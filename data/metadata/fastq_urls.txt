@@ -1,0 +1,6 @@
+https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR279/090/SRR27997290/SRR27997290_1.fastq.gz
+https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR279/090/SRR27997290/SRR27997290_2.fastq.gz
+https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR279/091/SRR27997291/SRR27997291_1.fastq.gz
+https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR279/091/SRR27997291/SRR27997291_2.fastq.gz
+https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR279/092/SRR27997292/SRR27997292_1.fastq.gz
+https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR279/092/SRR27997292/SRR27997292_2.fastq.gz

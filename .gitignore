@@ -216,3 +216,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Large sequencing files — download via scripts, do not commit
+data/raw_fastq/
+*.fastq.gz
+# Local notes / paper PDF
+CONTENT.MD
+main.pdf
+logs/
